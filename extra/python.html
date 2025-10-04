@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Programming Notes</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f8f9fa;
+            color: #212529;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #ffffff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        h1, h2, h3, h4 {
+            color: #343a40;
+            border-bottom: 2px solid #e9ecef;
+            padding-bottom: 10px;
+            margin-top: 1.5em;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2.5em;
+            color: #0056b3;
+            border-bottom: 3px solid #0056b3;
+        }
+
+        h2 {
+            font-size: 2em;
+            color: #495057;
+        }
+        
+        h3 {
+            font-size: 1.5em;
+        }
+        
+        h4 {
+            font-size: 1.2em;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        pre {
+            background-color: #e9ecef;
+            border: 1px solid #dee2e6;
+            border-radius: 5px;
+            padding: 15px;
+            overflow-x: auto;
+            font-family: "Courier New", Courier, monospace;
+            font-size: 0.95em;
+        }
+
+        code {
+            font-family: "Courier New", Courier, monospace;
+            background-color: #e9ecef;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+
+        ul, ol {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+        }
+
+        th, td {
+            border: 1px solid #dee2e6;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+
+        strong {
+            color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Python Programming Notes</h1>
+
+        <section id="intro">
+            <h2>Lecture 1: Introduction to Python & Setup</h2>
+            <h3>What is Python?</h3>
+            <p>Python is a high-level, interpreted, general-purpose programming language. [cite_start]It was created by Guido van Rossum and released in 1991. Python emphasizes code readability and allows programmers to express concepts in fewer lines of code. [cite: 66]</p>
+            
+            <h3>Features of Python</h3>
+            <ul>
+                [cite_start]<li>Easy to learn and use [cite: 68]</li>
+                [cite_start]<li>Interpreted language (no need to compile) [cite: 69]</li>
+                [cite_start]<li>High-level language with dynamic typing [cite: 70]</li>
+                [cite_start]<li>Extensive standard libraries and third-party modules [cite: 71]</li>
+                [cite_start]<li>Supports object-oriented, procedural, and functional programming [cite: 72]</li>
+                [cite_start]<li>Portable and open-source [cite: 73]</li>
+                [cite_start]<li>Large community support [cite: 74]</li>
+            </ul>
+
+            <h3>Installing Python</h3>
+            [cite_start]<p>You can install Python from the official Python website or by using Anaconda. [cite: 76] [cite_start]The current version is Python 3.x, as Python 2.x is now obsolete. [cite: 80]</p>
+            
+            <h3>Popular IDEs and Editors</h3>
+            <ul>
+                [cite_start]<li>IDLE (comes with Python) [cite: 81]</li>
+                [cite_start]<li>Jupyter Notebook (best for data science and notebooks) [cite: 82]</li>
+                [cite_start]<li>PyCharm (full-featured IDE by JetBrains) [cite: 83]</li>
+                [cite_start]<li>VS Code (lightweight and extensible editor) [cite: 84]</li>
+                [cite_start]<li>Spyder (scientific development IDE) [cite: 85]</li>
+            </ul>
+
+            <h3>Writing and Running Your First Python Program</h3>
+            [cite_start]<p>You can run Python code using the Python shell, by writing code in a <code>.py</code> file, or using an IDE. [cite: 87, 88]</p>
+            <pre><code># Example: a simple print statement
+[cite_start]print('Hello, Python!') [cite: 90]</code></pre>
+        </section>
+
+        <section id="variables">
+            <h2>Lecture 2: Variables, Expressions, and Data Types</h2>
+            <h3>Variables and Assignment</h3>
+            [cite_start]<p>A variable is a name given to a memory location that stores a value. [cite: 259] [cite_start]In Python, you do not need to declare the type of a variable; it's determined automatically based on the value assigned. [cite: 260, 261]</p>
+            <pre><code>x = 10
+name = "Alice"
+price = 99.99
+[cite_start]is_valid = True [cite: 262]</code></pre>
+
+            <h3>Basic Data Types</h3>
+            <ul>
+                [cite_start]<li><strong>int:</strong> Whole numbers without decimals (e.g., <code>5</code>, <code>-10</code>). [cite: 265, 266]</li>
+                [cite_start]<li><strong>float:</strong> Numbers with decimals (e.g., <code>3.14</code>, <code>-0.99</code>). [cite: 267, 268]</li>
+                [cite_start]<li><strong>str:</strong> A sequence of characters enclosed in quotes (e.g., <code>"Python"</code>). [cite: 269, 270]</li>
+                [cite_start]<li><strong>bool:</strong> Represents <code>True</code> or <code>False</code> values. [cite: 271, 272]</li>
+            </ul>
+
+            <h3>Type Casting</h3>
+            [cite_start]<p>Type casting is the process of converting one data type into another using functions like <code>int()</code>, <code>float()</code>, and <code>str()</code>. [cite: 274, 275]</p>
+            <pre><code>x = "100"
+[cite_start]y = int(x)     # Convert string to integer [cite: 276]
+[cite_start]z = float(x)   # Convert string to float [cite: 276]</code></pre>
+
+            <h3>Arithmetic and Logical Operators</h3>
+            [cite_start]<p>Python supports standard arithmetic operators (<code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>, <code>//</code>, <code>%</code>, <code>**</code>) [cite: 279] [cite_start]and logical operators (<code>and</code>, <code>or</code>, <code>not</code>)[cite: 281].</p>
+        </section>
+
+        <section id="conditionals-loops">
+            <h2>Lecture 3: Conditional Statements and Loops</h2>
+            <h3>if, if-else, if-elif-else</h3>
+            [cite_start]<p>Conditional statements execute blocks of code based on whether a condition is true. [cite: 95]</p>
+            <pre><code>marks = 75
+if marks >= 90:
+    print("Grade A")
+elif marks >= 75:
+    print("Grade B")
+else:
+    [cite_start]print("Fail") [cite: 102]</code></pre>
+
+            <h3>while Loop</h3>
+            [cite_start]<p>The <code>while</code> loop continues to execute as long as its condition remains true. [cite: 104]</p>
+            <pre><code>i = 1
+while i <= 5:
+    print(i)
+    [cite_start]i += 1 [cite: 105]</code></pre>
+
+            <h3>for Loop</h3>
+            [cite_start]<p>The <code>for</code> loop is used to iterate over a sequence (like a list, string, or range). [cite: 108]</p>
+            <pre><code>fruits = ["apple", "banana", "cherry"]
+for fruit in fruits:
+    [cite_start]print(fruit) [cite: 111]</code></pre>
+
+            <h3>break and continue</h3>
+            [cite_start]<p>The <code>break</code> statement exits a loop entirely, while <code>continue</code> skips the current iteration and proceeds to the next one. [cite: 113, 119, 120]</p>
+        </section>
+        
+        <section id="strings">
+            <h2>Python Strings</h2>
+            [cite_start]<p>A string is a sequence of characters enclosed in single, double, or triple quotes. [cite: 123] [cite_start]Strings are <strong>immutable</strong>, meaning their values cannot be changed after creation. [cite: 124]</p>
+
+            <h3>Accessing and Slicing</h3>
+            [cite_start]<p>You can access individual characters using indexing and ranges of characters using slicing. [cite: 127, 129]</p>
+            <pre><code>s = "Programming"
+[cite_start]print(s[0])       # Access first character: 'P' [cite: 128]
+[cite_start]print(s[0:6])     # Slice from index 0 to 5: 'Progra' [cite: 130]
+[cite_start]print(s[::-1])    # Reverse the string [cite: 130]</code></pre>
+
+            <h3>Common String Methods</h3>
+            <ul>
+                [cite_start]<li><code>upper()</code> / <code>lower()</code>: Convert to uppercase or lowercase. [cite: 132, 134]</li>
+                [cite_start]<li><code>capitalize()</code>: Capitalizes the first character of the string. [cite: 136]</li>
+                [cite_start]<li><code>title()</code>: Capitalizes the first character of each word. [cite: 138]</li>
+                [cite_start]<li><code>strip()</code>: Removes leading/trailing whitespace. [cite: 140]</li>
+                [cite_start]<li><code>replace(old, new)</code>: Replaces occurrences of a substring. [cite: 144]</li>
+                [cite_start]<li><code>split(delimiter)</code>: Splits the string into a list. [cite: 146]</li>
+                [cite_start]<li><code>join(iterable)</code>: Joins elements of an iterable into a string. [cite: 148]</li>
+                [cite_start]<li><code>find(substring)</code>: Returns the lowest index of a substring. [cite: 142]</li>
+                [cite_start]<li><code>startswith(prefix)</code> / <code>endswith(suffix)</code>: Checks for prefix or suffix. [cite: 150]</li>
+            </ul>
+        </section>
+
+        <section id="lists">
+            <h2>Python Lists</h2>
+            [cite_start]<p>Lists are ordered, mutable (changeable) collections of elements, defined with square brackets <code>[]</code>. [cite: 2, 284]</p>
+            
+            <h3>20 Common List Functions and Operations</h3>
+            <ol>
+                [cite_start]<li><strong>append()</strong>: Adds an item to the end of the list. [cite: 5]</li>
+                [cite_start]<li><strong>extend()</strong>: Adds all elements of another list to the end. [cite: 8]</li>
+                [cite_start]<li><strong>insert(i, x)</strong>: Inserts an item <code>x</code> at a given position <code>i</code>. [cite: 11]</li>
+                [cite_start]<li><strong>remove(x)</strong>: Removes the first occurrence of value <code>x</code>. [cite: 14]</li>
+                [cite_start]<li><strong>pop([i])</strong>: Removes and returns the item at a given index, or the last item if the index is not specified. [cite: 17]</li>
+                [cite_start]<li><strong>clear()</strong>: Removes all elements from the list. [cite: 20]</li>
+                [cite_start]<li><strong>index(x)</strong>: Returns the index of the first matching item <code>x</code>. [cite: 23]</li>
+                [cite_start]<li><strong>count(x)</strong>: Counts the number of occurrences of value <code>x</code>. [cite: 26]</li>
+                [cite_start]<li><strong>sort()</strong>: Sorts the list in ascending order. [cite: 29]</li>
+                [cite_start]<li><strong>reverse()</strong>: Reverses the order of elements in the list. [cite: 32]</li>
+                [cite_start]<li><strong>copy()</strong>: Returns a shallow copy of the list. [cite: 35]</li>
+                [cite_start]<li><strong>len()</strong>: Returns the number of elements in the list. [cite: 38]</li>
+                [cite_start]<li><strong>max()</strong>: Returns the maximum value in the list. [cite: 41]</li>
+                [cite_start]<li><strong>min()</strong>: Returns the minimum value in the list. [cite: 44]</li>
+                [cite_start]<li><strong>sum()</strong>: Returns the sum of all elements. [cite: 47]</li>
+                [cite_start]<li><strong>list()</strong>: Creates a list from an iterable. [cite: 50]</li>
+                [cite_start]<li><strong>in operator</strong>: Checks if an item exists in a list. [cite: 53]</li>
+                [cite_start]<li><strong>not in operator</strong>: Checks if an item does not exist in a list. [cite: 56]</li>
+                [cite_start]<li><strong>List comprehension</strong>: A concise way to create a new list from an existing iterable. [cite: 59]</li>
+                [cite_start]<li><strong>Nested lists</strong>: Lists that contain other lists, useful for creating matrices or grids. [cite: 62]</li>
+            </ol>
+        </section>
+        
+        <section id="tuples">
+            <h2>Python Tuples</h2>
+            [cite_start]<p>Tuples are ordered and <strong>immutable</strong> (unchangeable) collections, defined with parentheses <code>()</code>. [cite: 291] [cite_start]Because they are immutable, you cannot change their elements after creation. [cite: 294]</p>
+            <pre><code>t = (1, 2, 3)
+[cite_start]print(t[1]) # Access element at index 1 [cite: 293]</code></pre>
+        </section>
+
+        <section id="sets">
+            <h2>Python Sets</h2>
+            <p>Sets are unordered collections of <strong>unique</strong> items, defined with curly braces <code>{}</code>. [cite_start]Duplicates are automatically removed. [cite: 298, 299]</p>
+            <pre><code>s1 = {1, 2, 3}
+s2 = {3, 4, 5}
+[cite_start]print(s1.union(s2))         # {1, 2, 3, 4, 5} [cite: 301]
+[cite_start]print(s1.intersection(s2))  # {3} [cite: 302]</code></pre>
+        </section>
+        
+        <section id="dictionaries">
+            <h2>Python Dictionaries</h2>
+            [cite_start]<p>A dictionary is a mutable collection of unique <strong>key-value pairs</strong>. [cite: 189, 190] [cite_start]They are defined with curly braces <code>{}</code> and store data in the format <code>{key: value}</code>. [cite: 305]</p>
+            <pre><code>student = {
+    "name": "Alice",
+    "age": 21,
+    "course": "BCA"
+}
+[cite_start]print(student["name"]) # Access value by key [cite: 307]</code></pre>
+
+            <h3>Common Dictionary Methods</h3>
+            <ul>
+                [cite_start]<li><code>keys()</code>: Returns a view of all keys. [cite: 196]</li>
+                [cite_start]<li><code>values()</code>: Returns a view of all values. [cite: 199]</li>
+                [cite_start]<li><code>items()</code>: Returns a view of all key-value pairs. [cite: 202]</li>
+                [cite_start]<li><code>get(key, default)</code>: Safely retrieves a value by key, returning a default value if the key is not found. [cite: 205]</li>
+                [cite_start]<li><code>pop(key)</code>: Removes an item by its key and returns its value. [cite: 208]</li>
+            </ul>
+
+            <h3>Sorting Dictionaries</h3>
+            [cite_start]<p>You can sort a dictionary by its keys or values. [cite: 211, 213]</p>
+            <pre><code># Create a new dictionary sorted by values
+d = {"a": 12, "b": 21, "c": 11}
+sorted_by_value = dict(sorted(d.items(), key=lambda item: item[1]))
+[cite_start]print(sorted_by_value) # {'c': 11, 'a': 12, 'b': 21} [cite: 220]</code></pre>
+        </section>
+
+        <section id="functions">
+            <h2>Lecture 4: Functions and More</h2>
+            <h3>Defining and Calling Functions</h3>
+            [cite_start]<p>Functions are reusable blocks of code defined with the <code>def</code> keyword. [cite: 223] [cite_start]They can take parameters and can return a value using the <code>return</code> keyword. [cite: 226]</p>
+            <pre><code># A function that takes parameters and returns a value
+def square(x):
+    return x * x
+
+[cite_start]result = square(4) # result is 16 [cite: 226]</code></pre>
+
+            <h3>Function Parameters</h3>
+            <ul>
+                [cite_start]<li><strong>Positional</strong>: Arguments are passed in order. [cite: 231]</li>
+                <li><strong>Default</strong>: Parameters can have default values. [cite_start]<code>def greet(name='Guest')</code> [cite: 232]</li>
+                <li><strong>Keyword</strong>: Arguments are passed by name. [cite_start]<code>details(city='Delhi', name='Aman')</code> [cite: 233]</li>
+                [cite_start]<li><strong>Variable-length (*args)</strong>: Gathers extra positional arguments into a tuple. [cite: 234]</li>
+                [cite_start]<li><strong>Keyworded Variable-length (**kwargs)</strong>: Gathers extra keyword arguments into a dictionary. [cite: 235]</li>
+            </ul>
+
+            <h3>Lambda Functions</h3>
+            <p>Lambda functions are small, anonymous functions defined with the <code>lambda</code> keyword. [cite_start]They can take any number of arguments but can only have one expression. [cite: 237]</p>
+            <pre><code>square = lambda x: x * x
+[cite_start]print(square(5)) # Output: 25 [cite: 238]</code></pre>
+
+            <h3>Closures and Decorators</h3>
+            [cite_start]<p><strong>Closures</strong> are functions that remember the values from their enclosing scope even after the outer function has finished executing. [cite: 244] [cite_start]<strong>Decorators</strong> are a way to modify or extend the behavior of functions without permanently changing their code, using the <code>@decorator_name</code> syntax. [cite: 251]</p>
+        </section>
+        
+        <section id="map-filter-reduce">
+            <h2>Advanced Sequence Functions: map() and filter()</h2>
+            [cite_start]<p>Python provides powerful functions for working with sequences like lists. [cite: 312]</p>
+
+            <h3>map() Function</h3>
+            [cite_start]<p>The <code>map()</code> function applies a given function to each item of an iterable and returns a map object (which can be converted to a list). [cite: 324] [cite_start]Its goal is to transform every element. [cite: 344]</p>
+            <pre><code>nums = [1, 2, 3, 4]
+squares = list(map(lambda x: x**2, nums))
+[cite_start]print(squares)  # Output: [1, 4, 9, 16] [cite: 329, 330, 331]</code></pre>
+
+            <h3>filter() Function</h3>
+            [cite_start]<p>The <code>filter()</code> function creates an iterator from elements of an iterable for which a function returns <code>True</code>. [cite: 333] [cite_start]Its goal is to select a subset of elements. [cite: 344]</p>
+            <pre><code>nums = [1, 2, 3, 4, 5]
+evens = list(filter(lambda x: x % 2 == 0, nums))
+[cite_start]print(evens)  # Output: [2, 4] [cite: 314]</code></pre>
+
+            <h3>Summary Table: map() vs. filter()</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>map()</th>
+                        <th>filter()</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Function Goal</strong></td>
+                        [cite_start]<td>Transform all elements [cite: 344]</td>
+                        [cite_start]<td>Select elements that meet a condition [cite: 344]</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Returns</strong></td>
+                        [cite_start]<td>All elements after applying the function [cite: 344]</td>
+                        [cite_start]<td>Only elements where the function returns True [cite: 344]</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Output Size</strong></td>
+                        [cite_start]<td>Same as input [cite: 344]</td>
+                        [cite_start]<td>Less than or equal to the size of the input [cite: 344]</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Common Use</strong></td>
+                        [cite_start]<td>Modifying each item (e.g., squaring numbers) [cite: 344]</td>
+                        [cite_start]<td>Removing unwanted items (e.g., filtering odd numbers) [cite: 344]</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </div>
+</body>
+</html>
